@@ -1,0 +1,12 @@
+{
+  "extractedAt": "2026-11-30",
+  "source": "Hosted artifact norton-vs-rivals-live-comparison, via its published actions only (listrivals, getalloverview, getcomparison x30 brands)",
+  "entries": "23 comparison entries = 20 single companies + 3 combined groups over 30 brands (Nord\u2013Surfshark group, Kape Technologies, Malwarebytes group); the ten group brands are not separate entries",
+  "totals": "410 products = 232 offered / 120 partial / 58 not offered (hosted gapSummary, brand level, shipped verbatim in overview.json); entry-level merged gaps total 55 because group unions merge duplicate gap names",
+  "norton": "374 named brokers; stack $209.98 (Select Plus $99.99 + Privacy Monitor Assistant add-on $109.99)",
+  "groupMerging": "gaps/partials = union by product name; nortonOnly = intersection by key; features = best stated text per brand; brokers = normalised union of named lists (Nord group 500 named; Kape and Malwarebytes groups publish no named list); prices per brand, no group total invented",
+  "trims": "legacy nortonGaps/rivalGaps strings dropped; feature 'verdict' dropped; detail.atSubs and detail.reputation dropped; detail.brokerList kept; broker name lists in data/brokers/<entry>.json",
+  "mcafee": "getcomparison payload arrived inline (not as a saved file); reconstructed from the fresh getalloverview plus the inline payload's tiers, nortonOnly, scalar fields and checkedAt, as in the 2026-11-25 assembly",
+  "allMode": "Default selection 'All companies' is a dropdown-only mode (no All tab); Norton is light pink #f472b6 (tint #fce7f3) in All mode only. All-mode interactions mirror the hosted dashboard: Overview chart bars open the company's own comparison, the list below the chart ('The products behind the chart — every company') names each bar's products under the same three labels (counts include the one 'Data brokers' item, e.g. Nord group 6/20/11 = 37), Tiers & Cost chart bars open the company's Tiers & Cost page (Norton's bar inert), and All Brokers chart bars / match-table rows open the company's own Brokers tab",
+  "dataFreshness": "Re-verified 2026-11-30: fresh getalloverview payload byte-identical to the pull this data was assembled from, and a fresh getcomparison (optery) payload identical to the assembled source — no snapshot data had changed, so data files are unchanged in this regeneration; only the UI gained the All-mode click-through and product lists"
+}

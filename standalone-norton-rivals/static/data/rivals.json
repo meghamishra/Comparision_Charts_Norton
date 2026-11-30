@@ -1,0 +1,153 @@
+[
+  {
+    "id": "nord-group",
+    "name": "Nord–Surfshark group",
+    "kind": "Group",
+    "brands": [
+      "nord",
+      "surfshark",
+      "incogni",
+      "optery"
+    ]
+  },
+  {
+    "id": "kape",
+    "name": "Kape Technologies",
+    "kind": "Group",
+    "brands": [
+      "expressvpn",
+      "intego",
+      "cyberghost",
+      "pia"
+    ]
+  },
+  {
+    "id": "malwarebytes-group",
+    "name": "Malwarebytes group",
+    "kind": "Group",
+    "brands": [
+      "malwarebytes",
+      "azirevpn"
+    ]
+  },
+  {
+    "id": "aura",
+    "name": "Aura",
+    "kind": "Suite",
+    "brands": null
+  },
+  {
+    "id": "duckduckgo",
+    "name": "DuckDuckGo",
+    "kind": "Suite",
+    "brands": null
+  },
+  {
+    "id": "mcafee",
+    "name": "McAfee+",
+    "kind": "Suite",
+    "brands": null
+  },
+  {
+    "id": "bitdefender",
+    "name": "Bitdefender",
+    "kind": "Suite",
+    "brands": null
+  },
+  {
+    "id": "proton",
+    "name": "Proton",
+    "kind": "Suite",
+    "brands": null
+  },
+  {
+    "id": "experian",
+    "name": "Experian",
+    "kind": "Suite",
+    "brands": null
+  },
+  {
+    "id": "apple",
+    "name": "Apple iCloud+",
+    "kind": "Suite",
+    "brands": null
+  },
+  {
+    "id": "adguard",
+    "name": "AdGuard",
+    "kind": "Suite",
+    "brands": null
+  },
+  {
+    "id": "pureprivacy",
+    "name": "PurePrivacy",
+    "kind": "Suite",
+    "brands": null
+  },
+  {
+    "id": "cloaked",
+    "name": "Cloaked",
+    "kind": "Suite",
+    "brands": null
+  },
+  {
+    "id": "deleteme",
+    "name": "DeleteMe",
+    "kind": "Specialist",
+    "brands": null
+  },
+  {
+    "id": "kanary",
+    "name": "Kanary",
+    "kind": "Specialist",
+    "brands": null
+  },
+  {
+    "id": "dataseal",
+    "name": "DataSeal",
+    "kind": "Specialist",
+    "brands": null
+  },
+  {
+    "id": "helloprivacy",
+    "name": "HelloPrivacy",
+    "kind": "Specialist",
+    "brands": null
+  },
+  {
+    "id": "easyoptouts",
+    "name": "EasyOptOuts",
+    "kind": "Specialist",
+    "brands": null
+  },
+  {
+    "id": "privacyduck",
+    "name": "PrivacyDuck",
+    "kind": "Specialist",
+    "brands": null
+  },
+  {
+    "id": "brave",
+    "name": "Brave Browser",
+    "kind": "Free browser",
+    "brands": null
+  },
+  {
+    "id": "onerep",
+    "name": "OneRep",
+    "kind": "Specialist",
+    "brands": null
+  },
+  {
+    "id": "privacybee",
+    "name": "Privacy Bee",
+    "kind": "Specialist",
+    "brands": null
+  },
+  {
+    "id": "firefox",
+    "name": "Firefox",
+    "kind": "Free browser",
+    "brands": null
+  }
+]
